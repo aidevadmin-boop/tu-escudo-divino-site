@@ -39,8 +39,8 @@ footer{background:var(--navy);color:#C9D3EA;font:14px/1.6 Nunito,Arial,sans-seri
 <header><small>TU ESCUDO DIVINO</small><br><span class="kicker">Regalo gratis · 7 oraciones y 1 audio</span><h1>7 oraciones para tu hogar</h1><p>Un PDF con 7 oraciones cortas y un audio para esta noche.</p><img src="domo.jpg" alt="Una figura orando dentro de una cúpula de cristal con luz cálida"></header>
 <main class="wrap"><form id="f" data-word="ESCUDO" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFAO7mATw3OMnU6XWZewkEry4NVLS_BoYFhOMMig8xZLDqpYJ3m8aDfXTgtcbKsRFr3eRR_ZPWgqgVRnUTjMM8_GVRwoWSb5l_bZz01ciZH3Xtp9TaFf-shwSKqRpJjgyV2uYILZRUBlqFIWjDTpdiuOUA7wAGg79q0uiAWXC9Wz7j9j4xPbngj95Sj1BNwWdFhlmjzb8WNtDjvw==" action="https://7f2bed58.sibforms.com/serve/MUIFAO7mATw3OMnU6XWZewkEry4NVLS_BoYFhOMMig8xZLDqpYJ3m8aDfXTgtcbKsRFr3eRR_ZPWgqgVRnUTjMM8_GVRwoWSb5l_bZz01ciZH3Xtp9TaFf-shwSKqRpJjgyV2uYILZRUBlqFIWjDTpdiuOUA7wAGg79q0uiAWXC9Wz7j9j4xPbngj95Sj1BNwWdFhlmjzb8WNtDjvw==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a></span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:tuescudodivino@nacremedia.com">tuescudodivino@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Es de noche y la casa por fin se queda en silencio.</p><p>Apagas la última luz y piensas en todos los que duermen ahí: tus hijos, tu pareja, tus papás aunque estén lejos.</p><p>Quieres pedir por ellos. Y no sabes por dónde empezar. Solo te viene la pregunta de siempre: «¿estarán todos bien?»</p>
@@ -51,7 +51,7 @@ footer{background:var(--navy);color:#C9D3EA;font:14px/1.6 Nunito,Arial,sans-seri
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-21-dias.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="(PRUEBA: el formulario aún no está conectado a Brevo.)";setTimeout(go,900);return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");

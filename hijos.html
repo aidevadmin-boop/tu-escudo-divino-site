@@ -39,8 +39,8 @@ footer{background:var(--navy);color:#C9D3EA;font:14px/1.6 Nunito,Arial,sans-seri
 <header><small>TU ESCUDO DIVINO</small><br><span class="kicker">Regalo gratis · 3 días y 1 audio</span><h1>3 días de oración por tus hijos</h1><p>Un PDF con 3 oraciones y un audio corto.</p><img src="domo.jpg" alt="Una figura orando dentro de una cúpula de cristal con luz cálida"></header>
 <main class="wrap"><form id="f" data-word="HIJOS" data-endpoint="https://7f2bed58.sibforms.com/serve/MUIFAGuw2ZrkcuizmzwkE18-bCFfnil_9h2QGEvczNNrOdKC1xxb1UH0hdewF5zx4H4V-ELHnnQbpF1qZdc6TDBJ9fJkufrV6_iawtkS6GWiuDNh2sLQtuU7OG9FRpOtKaJe-rISsO0rE1e0DWsNP6RfbPy_htF2dzwEcQ1g4oUn8HeNViHreiqxFYSeEUbJW7Hk7Z2g_UHS3Xjjpg==" action="https://7f2bed58.sibforms.com/serve/MUIFAGuw2ZrkcuizmzwkE18-bCFfnil_9h2QGEvczNNrOdKC1xxb1UH0hdewF5zx4H4V-ELHnnQbpF1qZdc6TDBJ9fJkufrV6_iawtkS6GWiuDNh2sLQtuU7OG9FRpOtKaJe-rISsO0rE1e0DWsNP6RfbPy_htF2dzwEcQ1g4oUn8HeNViHreiqxFYSeEUbJW7Hk7Z2g_UHS3Xjjpg==" method="post"><h2>¿A qué correo te lo mandamos?</h2>
 <input type="email" name="EMAIL" required placeholder="tu@correo.com" autocomplete="email" aria-label="Tu correo">
-<label class="c"><input type="checkbox" id="ok" required> <span>Acepto los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a></span></label>
 <button class="btn" id="b" type="submit">Enviarme mi regalo</button>
+<p class="hint">Al enviar aceptas los <a href="privacidad.html#aviso-legal" target="_blank" rel="noopener">términos y condiciones</a> y el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
 <p class="hint">Gratis. Te llega en unos minutos. Puedes darte de baja cuando quieras.</p>
 <p class="hint">Te escribimos desde <a href="mailto:tuescudodivino@nacremedia.com">tuescudodivino@nacremedia.com</a>.</p><div class="msg" id="m"></div></form>
 <h2>Una escena que quizá conoces</h2><p>Son las tres de la tarde y estás en el trabajo, mirando el reloj.</p><p>Tus hijos están en la escuela, o en la calle, o en el celular de alguien. Y tú no ves nada de eso.</p><p>No ha pasado nada malo. Pero el pecho se te aprieta, y lo único que sale es: «Señor, cuídalos». Y sientes que se queda corto.</p>
@@ -51,7 +51,7 @@ footer{background:var(--navy);color:#C9D3EA;font:14px/1.6 Nunito,Arial,sans-seri
 (function(){var f=document.getElementById("f"),c=document.getElementById("ok"),b=document.getElementById("b"),m=document.getElementById("m");
 var ENDPOINT=f.getAttribute("data-endpoint"),WORD=f.getAttribute("data-word");
 window.addEventListener("pageshow",function(){b.disabled=false});
-f.addEventListener("submit",function(e){e.preventDefault();if(!c.checked){c.focus();return}b.disabled=true;window.fbq&&fbq("track","Lead");
+f.addEventListener("submit",function(e){e.preventDefault();b.disabled=true;window.fbq&&fbq("track","Lead");
 var go=function(){location.href="oferta-21-dias.html?guia="+WORD};
 if(ENDPOINT.indexOf("[")===0){m.style.display="block";m.textContent="(PRUEBA: el formulario aún no está conectado a Brevo.)";setTimeout(go,900);return}
 var d=new URLSearchParams();d.set("EMAIL",f.EMAIL.value);d.set("email_address_check","");d.set("locale","es");d.set("html_type","simple");
